@@ -1,0 +1,6 @@
+# Build artifacts
+.cache/
+toggle-mouse
+
+# macOS noise
+.DS_Store
